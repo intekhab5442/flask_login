@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Dashboard | Flask Auth Portal{% endblock %}
+{% block content %}
+<div class="card shadow-sm">
+  <div class="card-body p-4 p-md-5">
+    <span class="badge text-bg-success mb-3">Authenticated</span>
+    <h2>Welcome, {{ name }}!</h2>
+    <p class="text-muted">You have successfully logged in.</p>
+    <hr>
+    <dl class="row mb-0">
+      <dt class="col-sm-3">User name</dt><dd class="col-sm-9">{{ name }}</dd>
+      <dt class="col-sm-3">Email</dt><dd class="col-sm-9">{{ email }}</dd>
+    </dl>
+  </div>
+</div>
+{% endblock %}
